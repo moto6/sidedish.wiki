@@ -1,3 +1,30 @@
+## 1. 메인요리 목록조회 API
+
+| 구분     | 요청 메서드 | URL   |
+| -------- | ----------- | ----- |
+| 메인요리 | GET         | /main |
+| 국물요리 | GET         | /soup |
+| 반찬     | GET         | /side |
+
+## 2. 상세보기 API
+
+| 구분     | 요청 메서드 | URL       |
+| -------- | ----------- | --------- |
+| 메인요리 | GET         | /main/:id |
+| 국물요리 | GET         | /soup/:id |
+| 반찬     | GET         | /side/:id |
+
+
+
+https://github.com/Malloc72P/sidedish/wiki/Sidedish-API-%EC%84%A4%EA%B3%84
+
+
+
+요런느낌 좋을꺼같음
+
+
+
+
 # 든든한 반찬
 ```
 "[{
