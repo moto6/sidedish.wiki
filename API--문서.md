@@ -75,7 +75,38 @@
 ### 2. 리스트 베스트 카테고리 GET >> /banchan/best/{categoryId}
 http://13.125.229.168:8080/banchan/best/1
 ```json
-{"category_id":1,"name":"MAIN","items":[{"id":5,"topImage":"http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/70b0c77d3ef5cdd6269588685bbefe43.jpg","deliveryTypes":"DOMESTIC_POST","title":"[신논현 맛집]돼지국밥맛집","description":"종가집 1000년전통 돼지고기로 만든 순대!!","normalPrice":10000,"salePrice":9000,"badges":"EVENT, LAUNCHING"},{"id":6,"topImage":"http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/9c2c53b40a11b79c90549a058c2da4b7.jpg","deliveryTypes":"DOMESTIC_POST, NEXT_DAY","title":"[미노리키친] 규동 250g","description":"일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥","normalPrice":6500,"salePrice":7000,"badges":"EVENT"},{"id":7,"topImage":"http://public.codesquad.kr/jk/storeapp/data/2455226945d52f5aefd51f35d663bb16.jpg","deliveryTypes":"DOMESTIC_POST, NEXT_DAY","title":"[마샐미디쉬] 매콤마늘쫑 해산물볶음 180g","description":"탱글탱글한 새우와 오징어를 마늘쫑과 함께 매콤하게 볶아냈어요.","normalPrice":38000,"salePrice":27000,"badges":"EVENT, LAUNCHING"}]}
+{
+	"category_id": 1,
+	"name": "MAIN",
+	"items": [{
+		"id": 5,
+		"topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/70b0c77d3ef5cdd6269588685bbefe43.jpg",
+		"deliveryTypes": "DOMESTIC_POST",
+		"title": "[신논현 맛집]돼지국밥맛집",
+		"description": "종가집 1000년전통 돼지고기로 만든 순대!!",
+		"normalPrice": 10000,
+		"salePrice": 9000,
+		"badges": "EVENT, LAUNCHING"
+	}, {
+		"id": 6,
+		"topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/9c2c53b40a11b79c90549a058c2da4b7.jpg",
+		"deliveryTypes": "DOMESTIC_POST, NEXT_DAY",
+		"title": "[미노리키친] 규동 250g",
+		"description": "일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥",
+		"normalPrice": 6500,
+		"salePrice": 7000,
+		"badges": "EVENT"
+	}, {
+		"id": 7,
+		"topImage": "http://public.codesquad.kr/jk/storeapp/data/2455226945d52f5aefd51f35d663bb16.jpg",
+		"deliveryTypes": "DOMESTIC_POST, NEXT_DAY",
+		"title": "[마샐미디쉬] 매콤마늘쫑 해산물볶음 180g",
+		"description": "탱글탱글한 새우와 오징어를 마늘쫑과 함께 매콤하게 볶아냈어요.",
+		"normalPrice": 38000,
+		"salePrice": 27000,
+		"badges": "EVENT, LAUNCHING"
+	}]
+}
 ```
 ### 3. 상세보기 id로 상세보기 GET >> /banchan/detail/{itemId}
 http://13.125.229.168:8080/banchan/detail/1
@@ -168,5 +199,32 @@ http://13.125.229.168:8080/banchan/main
 ### 6. 리스트 반찬 GET >> /banchan/side
 - http://13.125.229.168:8080/banchan/side
 ```json
-[{"id":8,"topImage":"http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/9bd9158fb5ffbc46708b7928ee50708e.jpg","deliveryTypes":"DOMESTIC_POST, NEXT_DAY","title":"[빅마마의밥친구] 아삭 고소한 연근고기조림 250g","description":"편식하는 아이도 좋아하는 건강연근조림","normalPrice":5500,"salePrice":5500,"badges":"EVENT, LAUNCHING"},{"id":9,"topImage":"http://public.codesquad.kr/jk/storeapp/data/detail/H602F/670e7deefe1d84a4f4e058655fbd4d7c.jpg","deliveryTypes":"DOMESTIC_POST, NEXT_DAY","title":"[미노리키친] 일본식 우엉조림(킨피라고보) 80g","description":"한국식 우엉조림과는 다른 진한 감칠맛","normalPrice":3300,"salePrice":3500,"badges":"EVENT, LAUNCHING"},{"id":10,"topImage":"http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/341b8605fa224ec1808c4f169097d170.jpg","deliveryTypes":"DOMESTIC_POST, NEXT_DAY","title":"[마더앤찬] 명란치즈계란말이 230g","description":"아이반찬으로 최고 계란말이","normalPrice":3780,"salePrice":3779,"badges":"EVENT, LAUNCHING"}]
+[{
+	"id": 8,
+	"topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/HDF73/9bd9158fb5ffbc46708b7928ee50708e.jpg",
+	"deliveryTypes": "DOMESTIC_POST, NEXT_DAY",
+	"title": "[빅마마의밥친구] 아삭 고소한 연근고기조림 250g",
+	"description": "편식하는 아이도 좋아하는 건강연근조림",
+	"normalPrice": 5500,
+	"salePrice": 5500,
+	"badges": "EVENT, LAUNCHING"
+}, {
+	"id": 9,
+	"topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/H602F/670e7deefe1d84a4f4e058655fbd4d7c.jpg",
+	"deliveryTypes": "DOMESTIC_POST, NEXT_DAY",
+	"title": "[미노리키친] 일본식 우엉조림(킨피라고보) 80g",
+	"description": "한국식 우엉조림과는 다른 진한 감칠맛",
+	"normalPrice": 3300,
+	"salePrice": 3500,
+	"badges": "EVENT, LAUNCHING"
+}, {
+	"id": 10,
+	"topImage": "http://public.codesquad.kr/jk/storeapp/data/detail/H0FC6/341b8605fa224ec1808c4f169097d170.jpg",
+	"deliveryTypes": "DOMESTIC_POST, NEXT_DAY",
+	"title": "[마더앤찬] 명란치즈계란말이 230g",
+	"description": "아이반찬으로 최고 계란말이",
+	"normalPrice": 3780,
+	"salePrice": 3779,
+	"badges": "EVENT, LAUNCHING"
+}]
 ```
