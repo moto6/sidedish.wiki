@@ -15,12 +15,12 @@
 |1| 데이터추가 - 메인 | POST | /banchan/main |
 |2| 데이터추가 - 국물 | POST | /banchan/soup |
 |3| 데이터추가 - 반찬 | POST | /banchan/side |
-
-
+|4| 데이터추가 - 베스트 | POST | /banchan/best |
 
 
 # 2. Response 포맷
 ### 1. 리스트 메인요리 GET >> /banchan/best 
+- http://13.125.229.168:8080/banchan/best
 ```json
 [{
 	"category_id": 4,
