@@ -19,7 +19,7 @@
 
 
 # 2. Response 포맷
-### 리스트 - 메인요리 / GET >> /banchan/best 
+### 1. 리스트 메인요리 GET >> /banchan/best 
 ```json
 [{
 	"category_id": 4,
@@ -71,8 +71,23 @@
 	}]
 }]
 ```
-### 리스트 - 베스트 카테고리 / GET >> /banchan/best/{categoryId}
-### 상세보기 - id로 상세보기 / GET >> /banchan/detail/{itemId}
-### 리스트 - 메인 / GET >> /banchan/main
-### 리스트 - 국물 / GET >> /banchan/soup
-### 리스트 - 반찬 / GET >> /banchan/side
+### 2. 리스트 베스트 카테고리 GET >> /banchan/best/{categoryId}
+```json
+
+```
+### 3. 상세보기 id로 상세보기 GET >> /banchan/detail/{itemId}
+```json
+
+```
+### 4. 리스트 메인 GET >> /banchan/main
+```json
+
+```
+### 5. 리스트 국물 GET >> /banchan/soup
+```json
+
+```
+### 6. 리스트 반찬 GET >> /banchan/side
+```json
+
+```
