@@ -1,6 +1,5 @@
-### 1. 최종회고
-  - [링크](https://github.com/d-h-k/sidedish/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D---%EC%A0%84%EC%B2%B4%ED%9A%8C%EA%B3%A0-%EB%A7%88%EC%A7%80%EB%A7%89-2%EC%A3%BC%EC%B0%A8-%EA%B8%88%EC%9A%94%EC%9D%BC-)
-### 2. 개별회고
-  - Beemo
-  - Sally
-  - ppamppam
+- 서버죽음
+- 데이터베이스
+- 배포스크립트
+- 오프라인 공간
+- 개발자바닥이 좁다
